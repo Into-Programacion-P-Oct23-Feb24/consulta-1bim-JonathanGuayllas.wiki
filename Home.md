@@ -9,7 +9,7 @@ Para leer números se usa el int() y el float(), siendo int para enteros y float
 Los booleanos sólo poseen dos valores posibles: Verdadero o Falso. Python posee dos constantes para asignar estos valores: True y False. (variable = True) (Variable = False)
 # Consulta 02 
 ## Condicionales 
-### Condición IF en Python
+### Condición if en Python
 Una condicional if en Python, es una estructura que nos posibilita definir las acciones a ejecutar si se cumple cierta condición y de ese modo modificar la ejecución de tareas en un programa según lo que necesitemos.
 Para declarar la condición if en Python hacemos:
 1. Escribir “if” seguido de la condición más dos puntos.
@@ -27,6 +27,24 @@ La sentencia «elif» se utiliza para comprobar múltiples condiciones si una co
 Para probar varias expresiones, se puede utilizar una escalera de sentencias elif. Esto se llama una «elif ladder” (escalera elif). El controlador comprueba las condiciones de la sentencia if, y si se cumplen, se ejecuta el conjunto de sentencias de ese bloque.
 
 En caso contrario, el controlador pasa al primer bloque elif para evaluar las condiciones. El proceso continúa para todas las sentencias elif, y si determina en la evaluación que todas las condiciones if y elif se son falsas, se ejecuta el bloque else.
+## Bucles en Phyton
+### Ciclo while 
+Este es un ciclo repetitivo el cual ejecuta cierto fragmento de código, mientras siga cumpliendo con la condición preestablecida.
+Para ejecutar un ciclo while realizamos lo siguiente:
+1. Escribimos la palabra reservada while y le añadimos la condición que debe evaluar
+2. Cerramos la sentencia con ":".
+3. Para salir del ciclo infinito podemos añadir un contador.
+# Bibliografía
+
+González, J. D. M. (2020, agosto 30). Ciclo while en Python. Escribe y un while en Python. Programarya.com; ProgramarYa. https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while
+
+Python If, Else: todo sobre las sentencias condicionales. (2023, febrero 7). Formation Data Science | Datascientest.com. https://datascientest.com/es/python-if-else
+
+Tipos de datos; Números, Booleanos y Cadenas. (s/f). Azul School. Recuperado el 2 de diciembre de 2023, de https://www.azulschool.net/topic/tipos-de-datos-numeros-booleanos-y-cadenas/
+
+
+
+
 
 
 
